@@ -1,4 +1,6 @@
-###  Sunxi A10/A20 on uSD card
+###  Sunxi A10/A20
+http://linux-sunxi.org/  
+This mostly just works for OLinuXino, Cubieboards, Banana Pi etc. just use the correct defconfig when building u-boot
 
     make clean
     make A20-OLinuXino-Lime2_defconfig
