@@ -1,5 +1,6 @@
 ### BeagleBone Black
 http://elinux.org/Beagleboard:BeagleBoneBlack
+
 By default the BBB boots with the following boot order eMMC/uSD/UART0/USB0 however if you hold down S2 during power-up (note, power up, not reset the state is latched at power up and will survive a reset) then the boot order changes to SPI0/uSD/USB0/UART0
 
 <pre>
